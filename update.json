@@ -1,0 +1,15 @@
+{
+  "version": "1.2.1",
+  "date": "2026-11-27",
+  "notes": [
+    "The setup page fills in the person who ran the installer as the first administrator"
+  ],
+  "page": "https://mjsapps.net/mjsscan/",
+  "downloads": {
+    "windows-x64": "https://github.com/msanty573/MJSScan-Downloads/releases/download/latest/MJSScan-Setup-x64.exe",
+    "windows-arm64": "https://github.com/msanty573/MJSScan-Downloads/releases/download/latest/MJSScan-Setup-arm64.exe",
+    "macos-arm64": "https://github.com/msanty573/MJSScan-Downloads/releases/download/latest/MJSScan-macOS-arm64.pkg",
+    "macos-x86_64": "https://github.com/msanty573/MJSScan-Downloads/releases/download/latest/MJSScan-macOS-x86_64.pkg",
+    "linux": "https://github.com/msanty573/MJSScan-Downloads/releases/download/latest/MJSScan.tar.gz"
+  }
+}
