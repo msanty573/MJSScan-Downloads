@@ -21,7 +21,7 @@ code is not here.
 
 **Install**
 - **Windows and Mac:** run the installer. Python is included. It starts MJSScan as a service and shows a one-time setup code.
-  The installers are not signed yet, so Windows ("More info", "Run anyway") and macOS ("Open Anyway" in Privacy & Security) warn the first time.
+  The Mac installers are signed and checked by Apple. The Windows installers are not signed yet, so Windows ("More info", "Run anyway") may warn the first time.
 - **Linux**, as an administrator:
 
 ```
