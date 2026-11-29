@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "date": "2026-11-28",
+  "version": "1.5.0",
+  "date": "2026-11-29",
   "notes": [
-    "Exact security answers for Red Hat Enterprise Linux, Rocky Linux, Debian and Ubuntu-based systems",
-    "The setup wizard now downloads the vulnerability data and asks you to wait for it before the first scan",
-    "The server downloads advisories for a new kind of computer by itself; progress no longer makes the page jump",
-    "Windows installers built with Python 3.13"
+    "Accepted risks page: see every acceptance with its end date, and move them to a new server",
+    "New finding: Restart needed, when a computer has installed updates but not restarted",
+    "Fewer false alarms on RHEL, Rocky, AlmaLinux, Ubuntu and Debian: version banners no longer override the distribution's own advisories",
+    "Isolated networks: installing an isolated server switches MJSScan's package repository off"
   ],
   "page": "https://mjsapps.net/mjsscan/",
   "downloads": {
