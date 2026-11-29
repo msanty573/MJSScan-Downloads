@@ -1,58 +1,58 @@
 {
  "assets": {
   "MJSScan-SHA256.txt": {
-   "count": 0,
-   "id": 802988146,
-   "uploaded": "2026-11-28T03:02:32Z",
-   "version": "1.3.1"
+   "count": 1,
+   "id": 806530538,
+   "uploaded": "2026-11-29T00:38:15Z",
+   "version": "1.4.0"
   },
   "MJSScan-Setup-arm64.exe": {
    "count": 1,
-   "id": 802350710,
-   "uploaded": "2026-11-27T22:53:00Z",
-   "version": "1.3.1"
+   "id": 806530366,
+   "uploaded": "2026-11-29T00:38:17Z",
+   "version": "1.4.0"
   },
   "MJSScan-Setup-x64.exe": {
-   "count": 2,
-   "id": 802350718,
-   "uploaded": "2026-11-27T22:53:00Z",
-   "version": "1.3.1"
+   "count": 1,
+   "id": 806530375,
+   "uploaded": "2026-11-29T00:38:17Z",
+   "version": "1.4.0"
   },
   "MJSScan-macOS-arm64.pkg": {
-   "count": 0,
-   "id": 802988144,
-   "uploaded": "2026-11-28T03:02:36Z",
-   "version": "1.3.1"
+   "count": 1,
+   "id": 806530367,
+   "uploaded": "2026-11-29T00:38:17Z",
+   "version": "1.4.0"
   },
   "MJSScan-macOS-x86_64.pkg": {
-   "count": 0,
-   "id": 802988162,
-   "uploaded": "2026-11-28T03:02:37Z",
-   "version": "1.3.1"
+   "count": 1,
+   "id": 806530370,
+   "uploaded": "2026-11-29T00:38:18Z",
+   "version": "1.4.0"
   },
   "MJSScan.deb": {
    "count": 1,
-   "id": 802350833,
-   "uploaded": "2026-11-27T22:52:57Z",
-   "version": "1.3.1"
+   "id": 806530485,
+   "uploaded": "2026-11-29T00:38:14Z",
+   "version": "1.4.0"
   },
   "MJSScan.noarch.rpm": {
    "count": 1,
-   "id": 802350783,
-   "uploaded": "2026-11-27T22:52:56Z",
-   "version": "1.3.1"
+   "id": 806530450,
+   "uploaded": "2026-11-29T00:38:12Z",
+   "version": "1.4.0"
   },
   "MJSScan.tar.gz": {
    "count": 1,
-   "id": 802350711,
-   "uploaded": "2026-11-27T22:52:54Z",
-   "version": "1.3.1"
+   "id": 806530374,
+   "uploaded": "2026-11-29T00:38:10Z",
+   "version": "1.4.0"
   },
   "MJSScan.tar.gz.sha256": {
    "count": 0,
-   "id": 802350756,
-   "uploaded": "2026-11-27T22:52:55Z",
-   "version": "1.3.1"
+   "id": 806530420,
+   "uploaded": "2026-11-29T00:38:11Z",
+   "version": "1.4.0"
   }
  },
  "excluded": {
@@ -92,7 +92,7 @@
   },
   {
    "date": "2026-11-29",
-   "downloads": 2,
+   "downloads": 9,
    "update_checks": 0
   }
  ],
@@ -100,13 +100,31 @@
   "MJSScan-SHA256.txt": {
    "1.3.1": 1
   },
+  "MJSScan-Setup-arm64.exe": {
+   "1.3.1": 1
+  },
+  "MJSScan-Setup-x64.exe": {
+   "1.3.1": 2
+  },
   "MJSScan-macOS-arm64.pkg": {
    "1.3.1": 3
   },
   "MJSScan-macOS-x86_64.pkg": {
    "1.3.1": 3
+  },
+  "MJSScan.deb": {
+   "1.3.1": 1
+  },
+  "MJSScan.noarch.rpm": {
+   "1.3.1": 1
+  },
+  "MJSScan.tar.gz": {
+   "1.3.1": 1
+  },
+  "MJSScan.tar.gz.sha256": {
+   "1.3.1": 0
   }
  },
  "since": "2026-11-28",
- "updated": "2026-11-29T00:37:49+00:00"
+ "updated": "2026-11-29T01:26:25+00:00"
 }
