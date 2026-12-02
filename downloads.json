@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-02T05:00:23+00:00",
+ "updated": "2026-12-02T06:12:16+00:00",
  "since": "2026-11-28",
- "downloads": 62,
+ "downloads": 70,
  "by_platform": {
-  "Linux": 28,
-  "Windows": 16,
-  "macOS": 18
+  "Linux": 31,
+  "Windows": 18,
+  "macOS": 21
  },
  "by_version": {
+  "1.6.8": 8,
   "1.6.7": 7,
   "1.6.6": 7,
   "1.6.5": 7,
@@ -18,13 +19,13 @@
   "1.3.1": 2
  },
  "by_file": {
-  "MJSScan-macOS-arm64.pkg": 9,
-  "MJSScan-macOS-x86_64.pkg": 9,
-  "MJSScan-Setup-arm64.exe": 8,
-  "MJSScan-Setup-x64.exe": 8,
-  "MJSScan.deb": 9,
-  "MJSScan.noarch.rpm": 9,
-  "MJSScan.tar.gz": 10
+  "MJSScan-macOS-arm64.pkg": 11,
+  "MJSScan-macOS-x86_64.pkg": 10,
+  "MJSScan-Setup-arm64.exe": 9,
+  "MJSScan-Setup-x64.exe": 9,
+  "MJSScan.deb": 10,
+  "MJSScan.noarch.rpm": 10,
+  "MJSScan.tar.gz": 11
  },
  "update_checks": 0,
  "update_checks_by_file": {},
@@ -52,7 +53,7 @@
   },
   {
    "date": "2026-12-02",
-   "downloads": 62,
+   "downloads": 70,
    "update_checks": 0
   }
  ]
