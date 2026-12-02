@@ -1,10 +1,11 @@
 {
-  "version": "1.6.6",
+  "version": "1.6.7",
   "date": "2026-12-01",
   "notes": [
-    "The version number is shown under the logo in the menu and on the sign-in page.",
-    "No more false 'security update not installed' findings for module streams you do not use (Perl 5.32 on RHEL 8). Refresh the vulnerability data after updating.",
-    "The guide says plainly that MJSScan is developed and tested mainly on Red Hat Enterprise Linux 9."
+    "Windows security updates are now checked from Microsoft's Security Update Guide, also in isolated networks. A Windows version Microsoft does not list gets a note on the computer's page.",
+    "Search and filters with paging on Assets, Agents, Findings (by operating system) and Logs. Much faster on networks with thousands of agents.",
+    "Agents (0.9.5) report right after a restart.",
+    "A large colored grade on the Dashboard, and the score is now scaled to the size of the network: grades can change after updating (networks over 10 devices usually score higher; a critical finding keeps the grade at B or lower). The new box 'How this score is worked out' shows the steps."
   ],
   "page": "https://mjsapps.net/mjsscan/",
   "downloads": {
