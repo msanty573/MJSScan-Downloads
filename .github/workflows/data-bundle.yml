@@ -1,9 +1,10 @@
 # Monthly signed data bundle — lives in msanty573/MJSScan-Downloads as .github/workflows/data-bundle.yml
 # (source: the private MJSScan repo's packaging/data-bundle.yml).
 #
-# Every Monday this wakes up and only goes on when it is the FIRST Monday of the month (a cron line cannot say that: when both a
-# day of the month and a weekday are given, cron means "either"). "Run workflow" builds one at once, whatever the date.
-# For more frequent bundles, change the cron line and the gate step below (for example every Monday: delete the gate's day test).
+# Every Tuesday at 22:17 UTC (afternoon in the US Pacific zone, hours after Microsoft's usual release) this wakes up and only goes
+# on when it is PATCH TUESDAY, the second Tuesday of the month: days 8 to 14 (a cron line cannot say that: when both a day of the
+# month and a weekday are given, cron means "either"). "Run workflow" builds one at once, whatever the date.
+# For more frequent bundles, change the cron line and the gate step below (for example every Tuesday: delete the gate's day test).
 #
 # What it does: builds the bundle with the bundle tool from the newest published MJSScan release, signs it with the secret
 # BUNDLE_SIGNING_KEY, checks it (signature, a trial import, not suddenly smaller than last time) and publishes it to the release
@@ -15,7 +16,7 @@ name: Monthly signed data bundle
 
 on:
   schedule:
-    - cron: "17 6 * * 1"
+    - cron: "17 22 * * 2"
   workflow_dispatch:
 
 permissions:
@@ -33,12 +34,12 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       REPO: ${{ github.repository }}
     steps:
-      - name: Only the first Monday of the month (unless started by hand)
+      - name: Only Patch Tuesday, the second Tuesday of the month (unless started by hand)
         id: gate
         run: |
           day=$(date -u +%-d)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$day" -gt 7 ]; then
-            echo "Day $day of the month: not the first Monday, nothing to do."
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$day" -lt 8 ] || [ "$day" -gt 14 ]; }; then
+            echo "Day $day of the month: not Patch Tuesday, nothing to do."
             echo "go=false" >> "$GITHUB_OUTPUT"
           else
             echo "go=true" >> "$GITHUB_OUTPUT"
