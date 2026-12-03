@@ -1,9 +1,11 @@
 {
-  "version": "1.6.9",
-  "date": "2026-12-01",
+  "version": "1.7.11",
+  "date": "2026-12-02",
   "notes": [
-    "Computers with an agent now show the name they report, not an old network name; a reinstalled or moved agent reports at its next check-in instead of hours later; the user guide has uninstall instructions for the server and the agents.",
-    "Agents update themselves to 0.9.6. Everything from 1.6.8 is included."
+    "Signed data bundles for isolated networks, published every Patch Tuesday",
+    "Encrypted backup (restore from the command line), audit log forwarding to syslog, and history retention",
+    "Software bill of materials download, and one click to turn scheduled scans or email off",
+    "Fixes found in release testing"
   ],
   "page": "https://mjsapps.net/mjsscan/",
   "downloads": {
