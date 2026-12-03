@@ -1,0 +1,8 @@
+[mjsscan]
+name=MJSScan
+baseurl=https://msanty573.github.io/MJSScan-Downloads/rpm/
+enabled=1
+gpgcheck=1
+gpgkey=https://msanty573.github.io/MJSScan-Downloads/RPM-GPG-KEY-mjsscan
+metadata_expire=6h
+skip_if_unavailable=1

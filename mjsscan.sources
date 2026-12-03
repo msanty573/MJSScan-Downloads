@@ -1,0 +1,4 @@
+Types: deb
+URIs: https://msanty573.github.io/MJSScan-Downloads/apt
+Suites: ./
+Signed-By: /usr/share/keyrings/mjsscan-archive-keyring.gpg
