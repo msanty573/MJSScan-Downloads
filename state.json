@@ -7,13 +7,13 @@
    "version": "1.7.11"
   },
   "MJSScan-Setup-arm64.exe": {
-   "count": 1,
+   "count": 2,
    "id": 825598189,
    "uploaded": "2026-12-03T04:59:01Z",
    "version": "1.7.11"
   },
   "MJSScan-Setup-x64.exe": {
-   "count": 2,
+   "count": 3,
    "id": 825598194,
    "uploaded": "2026-12-03T04:59:03Z",
    "version": "1.7.11"
@@ -37,7 +37,7 @@
    "version": "1.7.11"
   },
   "MJSScan.deb": {
-   "count": 1,
+   "count": 2,
    "id": 825598325,
    "uploaded": "2026-12-03T04:58:52Z",
    "version": "1.7.11"
@@ -133,7 +133,7 @@
   },
   {
    "date": "2026-12-06",
-   "downloads": 94,
+   "downloads": 97,
    "update_checks": 0
   }
  ],
@@ -248,5 +248,5 @@
   }
  },
  "since": "2026-11-28",
- "updated": "2026-12-06T01:46:28+00:00"
+ "updated": "2026-12-06T10:34:39+00:00"
 }
